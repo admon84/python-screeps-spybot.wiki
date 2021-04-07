@@ -94,4 +94,4 @@ These are the configuration options currently available:
 - Upload spybot results to your Screeps account memory segment
 
 #### `results_segment_target` (number)
-- The Segment number where the spybot result data will be saved
+- The Segment number where results data will be saved
