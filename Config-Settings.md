@@ -24,11 +24,12 @@ These are the configuration options currently available:
 - Note: do not include `/api`, it is included automatically
 
 #### `api_secure` (boolean)
-- Secure API requests (https) - or `false` for insecure (http)
+- Secure API requests
+- Examples: `true` for secure (https) or `false` for insecure (http)
 
 #### `api_token` (string)
 - Screeps account authentication token
-- Default: `${SCREEPS_AUTH_TOKEN}`
+- Default: `${SCREEPS_AUTH_TOKEN}` (environment variable)
 - [Read about Screeps Auth Tokens](https://docs.screeps.com/auth-tokens.html)
 - Note: only needed if uploading results to Screeps account memory on a **public** server
 
@@ -50,11 +51,11 @@ These are the configuration options currently available:
 #### `target_players` (array)
 - List of player names to gather information on
 - Example: `- likeafox`
-- Note: dash each line for array items
+- Note: dash each line of array items
 
 #### `target_rooms` (array)
 - List of specific rooms to separately track resources
-- Note: dash each line for array items
+- Note: dash each line of array items
 
 
 ### Spy Tasks
@@ -67,7 +68,7 @@ These are the configuration options currently available:
 
 #### `spy_structures` (array)
 - List of structures to scan for resources
-- Note: dash each line for array items
+- Note: dash each line of array items
 
 #### `spy_market` (boolean)
 - Not implemented
